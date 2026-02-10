@@ -1,4 +1,4 @@
-const OFFICIAL_EMAIL = process.env.OFFICIAL_EMAIL || "abhinav1024.be23@chitkarauniversity.edu.in";
+const OFFICIAL_EMAIL = process.env.OFFICIAL_EMAIL || "manav1317.be23@chitkarauniversity.edu.in";
 
 function successResponse(data) {
     return {

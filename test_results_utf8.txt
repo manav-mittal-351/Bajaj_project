@@ -1,0 +1,77 @@
+﻿Running Test: GET /health
+Response:
+{
+    "is_success":  true,
+    "official_email":  "manav1317.be23@chitkarauniversity.edu.in"
+}
+[PASS] is_success is true
+[PASS] Email matches
+--------------------------------------------------
+Running Test: Fibonacci (7)
+Response:
+{
+    "is_success":  true,
+    "official_email":  "manav1317.be23@chitkarauniversity.edu.in",
+    "data":  [
+                 0,
+                 1,
+                 1,
+                 2,
+                 3,
+                 5,
+                 8
+             ]
+}
+[PASS] is_success is true
+[PASS] Email matches
+--------------------------------------------------
+Running Test: Prime Filter
+Response:
+{
+    "is_success":  true,
+    "official_email":  "manav1317.be23@chitkarauniversity.edu.in",
+    "data":  [
+                 2,
+                 7,
+                 11
+             ]
+}
+[PASS] is_success is true
+[PASS] Email matches
+--------------------------------------------------
+Running Test: LCM
+Response:
+{
+    "is_success":  true,
+    "official_email":  "manav1317.be23@chitkarauniversity.edu.in",
+    "data":  72
+}
+[PASS] is_success is true
+[PASS] Email matches
+--------------------------------------------------
+Running Test: HCF
+Response:
+{
+    "is_success":  true,
+    "official_email":  "manav1317.be23@chitkarauniversity.edu.in",
+    "data":  12
+}
+[PASS] is_success is true
+[PASS] Email matches
+--------------------------------------------------
+Running Test: AI Question
+Response:
+{
+    "is_success":  true,
+    "official_email":  "manav1317.be23@chitkarauniversity.edu.in",
+    "data":  "Mumbai"
+}
+[PASS] is_success is true
+[PASS] Email matches
+--------------------------------------------------
+Running Test: Error - Invalid Key
+[PASS] Properly failed with error
+--------------------------------------------------
+Running Test: Error - Multiple Keys
+[PASS] Properly failed with error
+--------------------------------------------------

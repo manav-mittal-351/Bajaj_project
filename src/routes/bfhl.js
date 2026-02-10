@@ -13,7 +13,7 @@ const router = express.Router();
 router.get("/health", (req, res) => {
     const OFFICIAL_EMAIL =
         process.env.OFFICIAL_EMAIL ||
-        "abhinav1024.be23@chitkarauniversity.edu.in";
+        "manav1317.be23@chitkarauniversity.edu.in";
     return res.status(200).json({
         is_success: true,
         official_email: OFFICIAL_EMAIL,
